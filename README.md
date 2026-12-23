@@ -12,9 +12,9 @@ Discipline over motivation, accountability without the guilt trip.
 
 Platforms: **iOS · macOS**
 
-<img src="docs/focus-iphone.png" width="270" alt="Focus on iPhone — a dark screen with a one-hour daily goal countdown and a single Start button">
+<img src="docs/demo.gif" width="270" alt="Focus running: start a session, the countdown ticks, then the Progress and Settings tabs"> <img src="docs/focus-iphone.png" width="270" alt="Focus on iPhone — a dark screen with a one-hour daily goal countdown and a single Start button">
 
-## Status — in testing
+## Status
 
 Focus is **currently in testing and not yet on the App Store**. The app builds and runs
 today, and TestFlight builds go out to early testers as we polish it toward release.
@@ -23,9 +23,7 @@ If you would like to test it, write to
 we'll send you an invite. Blunt feedback and bug reports are the most useful
 contribution at this stage. You can also build it from source — instructions below.
 
-<p>&nbsp;</p>
-
-## ⚠️ First: you need Xcode
+## Requirements
 
 This project is complete, but building an Apple app requires full **Xcode**, not just
 the Command Line Tools.
@@ -36,8 +34,6 @@ the Command Line Tools.
    `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
 
 Requires **Xcode 16 or newer** (the project uses the modern synchronized-folder format).
-
-<p>&nbsp;</p>
 
 ## Run it
 
@@ -58,7 +54,13 @@ Requires **Xcode 16 or newer** (the project uses the modern synchronized-folder 
 ### On your Mac
 Select the **FocusMac** scheme and press **▶ Run**.
 
-<p>&nbsp;</p>
+## Use it as a base
+
+MIT licensed, so you can build your own app on top of it.
+
+1. Fork this repo, or download it as a ZIP from the green Code button.
+2. Rename the app and change the bundle ID (`com.brandonnelson.focus`) to your own.
+3. Open the folder with an AI coding tool and tell it what you want to change.
 
 ## How it works
 
@@ -75,8 +77,6 @@ Select the **FocusMac** scheme and press **▶ Run**.
 
 It ships with one starter activity so it's usable immediately.
 
-<p>&nbsp;</p>
-
 ## Design
 
 Focus follows the SDIT brand: a warm paper background, deep-ink text, and a calm
@@ -91,8 +91,6 @@ tools feel like one suite. Brand tokens live in `Focus/Theme.swift` (`enum Brand
 | Marine | `#234E70` | Primary accent |
 | Gold | `#A8842C` | Emphasis |
 
-<p>&nbsp;</p>
-
 ## Notes
 
 - **Private & offline.** No accounts, no network. Your data is a single JSON file in the
@@ -100,9 +98,7 @@ tools feel like one suite. Brand tokens live in `Focus/Theme.swift` (`enum Brand
 - **Make it yours.** Daily goals, rewards, colors, and the reminder are all editable in the
   app — no code changes needed.
 
-<p>&nbsp;</p>
-
-## Project layout
+## What's in here
 
 ```
 Focus.xcodeproj          The Xcode project (Focus + FocusMac targets)
@@ -120,8 +116,6 @@ Focus/
   Assets.xcassets        App icon + accent color
 ```
 
-<p>&nbsp;</p>
+## License
 
----
-
-© 2026 Brandon Nelson · Released under the [MIT License](LICENSE).
+[MIT](LICENSE). © 2026 Brandon Nelson.
