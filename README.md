@@ -1,16 +1,13 @@
-<!-- SDIT Tools · Focus -->
-
 # Focus
 
-**Attention & Deep Work** — a tool from the [San Diego Institute of Technology](https://sandiegotech.org).
+**Attention & Deep Work**
 
 The world is engineered to pull your attention away from what matters. Focus is an
 app to help you get it back: press one button, watch a calm countdown toward your
 daily goal, build the hours up over time, and work toward a reward you choose.
 Discipline over motivation, accountability without the guilt trip.
 
-> Part of [**SDIT Tools**](https://sandiegotech.org/tools/) — free, open-source software
-> built for focus, privacy, and performance in the age of AI.
+> A personal project by [Brandon Nelson](https://github.com/localastronaut).
 > **Free · Open Source · MIT Licensed · No accounts, no feed, no algorithm.**
 
 Platforms: **iOS · macOS**
@@ -127,4 +124,4 @@ Focus/
 
 ---
 
-© San Diego Institute of Technology · 501(c)(3) nonprofit · Released under the MIT License.
+© 2026 Brandon Nelson · Released under the [MIT License](LICENSE).
